@@ -9,7 +9,6 @@ function Pagination({
   totalPages,
   onPageChange,
 }: PaginationProps) {
-  const maxVisiblePages = 5; // Maximum number of visible page buttons
   const handlePageChange = (page: number) => {
     if (page >= 1 && page <= totalPages) {
       onPageChange(page);
